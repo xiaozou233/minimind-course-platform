@@ -30,6 +30,13 @@ function v2IndexPlugin() {
         next()
       })
     },
+    async closeBundle() {
+      const outDir = path.resolve(__dirname, "dist-v2/public")
+      await fs.copyFile(
+        path.resolve(outDir, "index-v2.html"),
+        path.resolve(outDir, "index.html"),
+      )
+    },
   }
 }
 
