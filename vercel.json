@@ -1,0 +1,11 @@
+{
+  "installCommand": "cd frontend && npm install",
+  "buildCommand": "cd frontend && npm run build:v2",
+  "outputDirectory": "frontend/dist-v2/public",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index-v2.html"
+    }
+  ]
+}
